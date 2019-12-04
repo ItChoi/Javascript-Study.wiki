@@ -19,7 +19,14 @@
 ### 2. ES6 문법 비교
 - ES6 추가 문법
   - let과 const
+    - let은 blcok-level scope
+    - let은 중복 선언 불가, 값 변경 가능
 
+    ```javascript
+    let a = "123";
+    let a = "12345"; // x
+    a = "12345"; // o
+    ```
 
 ### 참조
 1. [http://kangax.github.io/compat-table/es6/](http://kangax.github.io/compat-table/es6/ "ECMAScript 브라우저 호환 체크")
