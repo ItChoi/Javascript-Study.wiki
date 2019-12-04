@@ -18,10 +18,7 @@
   
 ### 2. ES6 문법 비교
 - ES6 추가 문법
-  - ㄴㅁㅇ
-```
-String asad = "asdsadsad";
-```
+  - let과 const
 
 
 ### 참조
